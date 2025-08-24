@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Editkaro.in Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎬 Editkaro.in Portfolio</h1>
+    <p>Social Media Marketing & Video Editing Agency</p>
+</header>
+
+<!-- Filter Buttons -->
+<div class="filter-buttons">
+    <button class="filter-btn active" data-category="all">All</button>
+    <button class="filter-btn" data-category="short">Short Form</button>
+    <button class="filter-btn" data-category="long">Long Form</button>
+    <button class="filter-btn" data-category="gaming">Gaming</button>
+    <button class="filter-btn" data-category="football">Football</button>
+    <button class="filter-btn" data-category="ecommerce">E-Commerce Ads</button>
+    <button class="filter-btn" data-category="documentary">Documentary</button>
+    <button class="filter-btn" data-category="color">Color Grading</button>
+    <button class="filter-btn" data-category="anime">Anime</button>
+    <button class="filter-btn" data-category="ads">Ads</button>
+</div>
+
+<!-- Video Gallery -->
+<div class="gallery">
+
+    <!-- Short Form -->
+    <div class="video-card" data-category="short">
+        <img src="https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg" alt="Short Video" class="thumbnail">
+        <div class="overlay">
+            <button class="play-btn" data-video="social1.mp4">▶</button>
+        </div>
+        <h3>Social Media Reel</h3>
+    </div>
+
+    <!-- Long Form -->
+    <div class="video-card" data-category="long">
+        <img src="https://images.pexels.com/photos/2764671/pexels-photo-2764671.jpeg" alt="Long Video" class="thumbnail">
+        <div class="overlay">
+            <button class="play-btn" data-video="social1.mp4">▶</button>
+        </div>
+        <h3>Documentary Style Video</h3>
+    </div>
+
+    <!-- Gaming -->
+    <div class="video-card" data-category="gaming">
+        <img src="https://images.pexels.com/photos/7862360/pexels-photo-7862360.jpeg" alt="Gaming Video" class="thumbnail">
+        <div class="overlay">
+            <button class="play-btn" data-video="social1.mp4">▶</button>
+        </div>
+        <h3>Gaming Montage</h3>
+    </div>
+
+    <!-- Football -->
+    <div class="video-card" data-category="football">
+        <img src="football1.jpg" alt="Football Video" class="thumbnail">
+        <div class="overlay">
+            <button class="play-btn" data-video="football1.mp4">▶</button>
+        </div>
+        <h3>Football Highlights</h3>
+    </div>
+
+    <!-- E-Commerce Ads -->
+    <div class="video-card" data-category="ecommerce">
+        <img src="https://images.pexels.com/photos/5632395/pexels-photo-5632395.jpeg" alt="E-Commerce Ad" class="thumbnail">
+        <div class="overlay">
+            <button class="play-btn" data-video="social1.mp4">▶</button>
+        </div>
+        <h3>Product Ad</h3>
+    </div>
+
+    <!-- Anime -->
+    <div class="video-card" data-category="anime">
+        <img src="anime1.jpg" alt="Anime Video" class="thumbnail">
+        <div class="overlay">
+            <button class="play-btn" data-video="anime1.mp4">▶</button>
+        </div>
+        <h3>Anime Edit</h3>
+    </div>
+
+</div>
+
+<!-- Lightbox Modal -->
+<div class="lightbox" id="lightbox">
+    <div class="lightbox-content">
+        <span class="close-btn" id="closeBtn">&times;</span>
+        <video id="lightboxVideo" controls autoplay></video>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
